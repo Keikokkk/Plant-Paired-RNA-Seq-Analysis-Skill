@@ -1,0 +1,7 @@
+sample	fastq_1	fastq_2	group	batch
+CK_1	00_rawdata/CK_1_1.fastq.gz	00_rawdata/CK_1_2.fastq.gz	Control	B1
+CK_2	00_rawdata/CK_2_1.fastq.gz	00_rawdata/CK_2_2.fastq.gz	Control	B1
+CK_3	00_rawdata/CK_3_1.fastq.gz	00_rawdata/CK_3_2.fastq.gz	Control	B1
+TR_1	00_rawdata/TR_1_1.fastq.gz	00_rawdata/TR_1_2.fastq.gz	Treatment	B1
+TR_2	00_rawdata/TR_2_1.fastq.gz	00_rawdata/TR_2_2.fastq.gz	Treatment	B1
+TR_3	00_rawdata/TR_3_1.fastq.gz	00_rawdata/TR_3_2.fastq.gz	Treatment	B1

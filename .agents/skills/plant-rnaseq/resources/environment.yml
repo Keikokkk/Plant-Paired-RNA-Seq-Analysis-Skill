@@ -1,0 +1,47 @@
+name: plant_rnaseq
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python>=3.10,<3.13
+  - pandas
+  - numpy
+  - pyyaml
+  - matplotlib
+  - seaborn
+  - sra-tools
+  - aria2
+  - pigz
+  - fastqc
+  - multiqc
+  - fastp
+  - trim-galore
+  - cutadapt
+  - hisat2
+  - samtools
+  - subread
+  - gffread
+  - rseqc
+  - eggnog-mapper
+  - diamond
+  - r-base>=4.3
+  - r-optparse
+  - r-ggplot2
+  - r-pheatmap
+  - r-ggrepel
+  - r-dplyr
+  - r-tidyr
+  - r-readr
+  - r-tibble
+  - r-rcolorbrewer
+  - r-upsetr
+  - r-ashr
+  - bioconductor-deseq2
+  - bioconductor-clusterprofiler
+  - bioconductor-enrichplot
+  - bioconductor-apeglm
+  - bioconductor-gosemsim
+  - bioconductor-go.db
+  - bioconductor-annotationdbi
+  - bioconductor-org.at.tair.db
